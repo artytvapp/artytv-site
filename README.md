@@ -2,7 +2,7 @@
 
 # artytv.app: Arty's website
 
-**Version:** 1.0 — Last updated 2026-12-03
+**Version:** 1.1 — Last updated 2026-12-03
 
 The marketing site for Arty ("Arty – Art for Your TV"), to be published at `https://artytv.app` (decisions.md R3.65 in
 the artyv2 repo). It gives App Store Connect its support and privacy policy addresses and is the page to send people
@@ -28,11 +28,13 @@ App Store Connect: marketing URL `https://artytv.app/`, support URL `https://art
 
 The places still to fill are marked in red on the pages (`class="todo"`):
 
-1. **The contact address** (support and privacy pages, both languages): a dedicated address, not a personal one.
-2. **The developer's name** for the privacy policy, as the App Store will show it.
-3. **The date** of the privacy policy.
+1. **The developer's name** for the privacy policy, as the App Store will show it.
+2. **The date** of the privacy policy.
 
-Then: register artytv.app (the owner), choose the host (GitHub Pages from a public repo, or Cloudflare Pages; both free and
+The contact address is `support@artytv.app` (support and privacy pages, both languages). It works only once mail for
+the domain is forwarded to a real mailbox (most registrars offer free forwarding; a .app domain needs no HTTPS for mail).
+
+Then: register artytv.app (the owner), set up the mail forwarding, choose the host (GitHub Pages from a public repo, or Cloudflare Pages; both free and
 both serve HTTPS, which a `.app` domain requires), point the domain at it. When the app is live, replace the "Coming
 soon to the App Store" line with Apple's App Store badge and the app's link (Apple's marketing guidelines apply to the
 badge).
@@ -68,3 +70,4 @@ with `sips`), as the Apple TV shows them; every one is CC0 from its museum:
 | Version | Date | Changes |
 |---|---|---|
 | 1.0 | 2026-12-03 | First version (the domain chosen 2026-12-03): home, support and privacy pages in English and French; three places left to fill. |
+| 1.1 | 2026-12-03 | The contact address is support@artytv.app, on the support and privacy pages in both languages; two places left to fill. |
