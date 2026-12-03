@@ -2,7 +2,7 @@
 
 # artytv.app: Arty's website
 
-**Version:** 1.5 — Last updated 2026-12-03
+**Version:** 1.6 — Last updated 2026-12-03
 
 The marketing site for Arty ("Arty – Art for Your TV"), to be published at `https://artytv.app` (decisions.md R3.65 in
 the artyv2 repo). It gives App Store Connect its support and privacy policy addresses and is the page to send people
@@ -51,7 +51,10 @@ custom domain artytv.app; first built 2026-12-03. DNS is at Namecheap (the regis
 Namecheap's own parking records (`@` URL Redirect, `www` CNAME `parkingpage.namecheap.com`) are removed. Its mail
 forwarding (MX `eforward*.registrar-servers.com`) stays: support@artytv.app is forwarded there. The certificate (Let's Encrypt, for
 artytv.app and www.artytv.app, renewed by GitHub) was issued 2026-12-03 and Enforce HTTPS is on; `www` redirects to
-the bare domain. Browsers always use HTTPS for `.app`. When the app is live, replace the "Coming soon to the App Store" line with Apple's App
+the bare domain. Browsers always use HTTPS for `.app`.
+
+artytv.app is a **verified domain** of the artytvapp account (its Settings › Pages, 2026-12-03), so no other GitHub
+account can publish under it. That needs the TXT record `_github-pages-challenge-artytvapp` at Namecheap to stay. When the app is live, replace the "Coming soon to the App Store" line with Apple's App
 Store badge and the app's link (Apple's marketing guidelines apply to the badge).
 
 Facts on the pages follow the 1.0 builds (TV 19, companion 16) and app-store/listing.md 1.1 in artyv2. Change them
@@ -90,3 +93,4 @@ with `sips`), as the Apple TV shows them; every one is CC0 from its museum:
 | 1.3 | 2026-12-03 | Published: the privacy policy dated 3 December 2026 and naming no developer; nothing left to fill. |
 | 1.4 | 2026-12-03 | Hosting: GitHub Pages from `artytvapp/artytv-site`, `/docs`, artytv.app; the DNS records for Namecheap. |
 | 1.5 | 2026-12-03 | Live at https://artytv.app: DNS set at Namecheap, the certificate issued, Enforce HTTPS on. |
+| 1.6 | 2026-12-03 | artytv.app verified for the artytvapp account (TXT record at Namecheap). |
