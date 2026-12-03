@@ -2,7 +2,7 @@
 
 # artytv.app: Arty's website
 
-**Version:** 1.2 — Last updated 2026-12-03
+**Version:** 1.3 — Last updated 2026-12-03
 
 The marketing site for Arty ("Arty – Art for Your TV"), to be published at `https://artytv.app` (decisions.md R3.65 in
 the artyv2 repo). It gives App Store Connect its support and privacy policy addresses and is the page to send people
@@ -30,10 +30,9 @@ App Store Connect: marketing URL `https://artytv.app/`, support URL `https://art
 
 ## Before publishing
 
-The places still to fill are marked in red on the pages (`class="todo"`):
-
-1. **The developer's name** for the privacy policy, as the App Store will show it.
-2. **The date** of the privacy policy.
+Nothing is left to fill. The privacy policy does not name the developer (the App Store page does); to name them,
+change that sentence in both languages. Its date is the day it was published; change it with any change to the
+policy.
 
 The contact address is `support@artytv.app` (support and privacy pages, both languages). It works only once mail for
 the domain is forwarded to a real mailbox (most registrars offer free forwarding; a .app domain needs no HTTPS for mail).
@@ -76,3 +75,4 @@ with `sips`), as the Apple TV shows them; every one is CC0 from its museum:
 | 1.0 | 2026-12-03 | First version (the domain chosen 2026-12-03): home, support and privacy pages in English and French; three places left to fill. |
 | 1.1 | 2026-12-03 | The contact address is support@artytv.app, on the support and privacy pages in both languages; two places left to fill. |
 | 1.2 | 2026-12-03 | The site moved into `docs/` for GitHub Pages (the host chosen), with `CNAME` and `.nojekyll`; commits by GitHub's no-reply address. |
+| 1.3 | 2026-12-03 | Published: the privacy policy dated 3 December 2026 and naming no developer; nothing left to fill. |
