@@ -2,7 +2,7 @@
 
 # artytv.app: Arty's website
 
-**Version:** 1.1 — Last updated 2026-12-03
+**Version:** 1.2 — Last updated 2026-12-03
 
 The marketing site for Arty ("Arty – Art for Your TV"), to be published at `https://artytv.app` (decisions.md R3.65 in
 the artyv2 repo). It gives App Store Connect its support and privacy policy addresses and is the page to send people
@@ -14,11 +14,15 @@ be public. Nothing here may name a person, a house, a host or an email address t
 
 ## Pages
 
+The site is the `docs/` folder, which GitHub Pages serves from `main` (`docs/CNAME` names artytv.app;
+`docs/.nojekyll` serves the files as they are). This README is not published.
+
+
 | Address | File |
 |---|---|
-| `/` | `index.html`: what Arty is, the frames, the companion, privacy, the sources and the not-affiliated line |
-| `/support/` | `support/index.html`: contact and questions and answers |
-| `/privacy/` | `privacy/index.html`: the privacy policy |
+| `/` | `docs/index.html`: what Arty is, the frames, the companion, privacy, the sources and the not-affiliated line |
+| `/support/` | `docs/support/index.html`: contact and questions and answers |
+| `/privacy/` | `docs/privacy/index.html`: the privacy policy |
 | `/fr/`, `/fr/support/`, `/fr/privacy/` | the same in French, with the apps' own French names for screens and buttons |
 
 App Store Connect: marketing URL `https://artytv.app/`, support URL `https://artytv.app/support/`, privacy policy URL
@@ -45,14 +49,14 @@ together.
 ## Preview
 
 ```bash
-/usr/bin/python3 -m http.server 8766 --bind 127.0.0.1 --directory ~/development/artytv-site
+/usr/bin/python3 -m http.server 8766 --bind 127.0.0.1 --directory ~/development/artytv-site/docs
 ```
 
 Then open `http://localhost:8766/`. Links are root-relative, so opening the files directly does not work.
 
 ## Pictures
 
-`img/` holds framed works from Arty's starter gallery (artyv2 `Assets/starter/gallery`, converted to 1600-pixel JPEG
+`docs/img/` holds framed works from Arty's starter gallery (artyv2 `Assets/starter/gallery`, converted to 1600-pixel JPEG
 with `sips`), as the Apple TV shows them; every one is CC0 from its museum:
 
 | File | Work | Source |
@@ -71,3 +75,4 @@ with `sips`), as the Apple TV shows them; every one is CC0 from its museum:
 |---|---|---|
 | 1.0 | 2026-12-03 | First version (the domain chosen 2026-12-03): home, support and privacy pages in English and French; three places left to fill. |
 | 1.1 | 2026-12-03 | The contact address is support@artytv.app, on the support and privacy pages in both languages; two places left to fill. |
+| 1.2 | 2026-12-03 | The site moved into `docs/` for GitHub Pages (the host chosen), with `CNAME` and `.nojekyll`; commits by GitHub's no-reply address. |
