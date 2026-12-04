@@ -1,0 +1,44 @@
+Arty privacy policy
+Last updated 4 December 2026
+
+In short: Arty collects no data. It has no account and no sign-in, shows no ads, contains no analytics or tracking code, and sends nothing about you to its developer. This policy covers the Arty apps for Apple TV, iPhone, iPad and Mac, and this website. Arty is made by an independent developer, named as the seller on its App Store page.
+
+WHAT STAYS IN YOUR OWN ICLOUD
+
+If you use iCloud, Arty keeps your galleries, your settings, the works and artists you have hidden, the names you give your Apple TVs and when each was last active, in your own private iCloud storage, so that your devices stay in step. This storage belongs to your Apple Account; the developer cannot see it. Apple's privacy policy applies to iCloud. On the Apple TV, iCloud is optional.
+
+If you share your Arty with another Apple Account (a household), the galleries and settings you share are shared through iCloud with that account only. To join, the other account's Apple TV shows a code; when you type it into your app, the link to your shared Arty is kept in Arty's public iCloud database, under a name that can only be found with that code. Your app deletes it once the Apple TV has joined, or when you cancel, and an Apple TV no longer accepts it after 15 minutes.
+
+WHAT YOUR DEVICES FETCH
+
+- Arty's catalogue (the list of works, artists and galleries) is read from Arty's public iCloud database. It is the same for everyone and says nothing about you.
+
+- The pictures are fetched by your device directly from the museums and libraries that hold them: the Art Institute of Chicago, The Metropolitan Museum of Art, the Cleveland Museum of Art, the National Gallery of Art, the Library of Congress and Wikimedia Commons. Like any web request, this lets their servers see your network address and what was asked for. Their own privacy policies apply. Arty sends them no identifier of yours.
+
+- Works not reviewed by Arty, if an adult turns this option on, are found by sending the museums searches made from the gallery's rules (artist names, for example), in the same direct way.
+
+FEATURES YOU SET UP YOURSELF
+
+- Your own pictures. A Mac running Arty can serve a folder of your images to your Apple TVs. The pictures travel directly between your Mac and your Apple TVs; the Mac's address, its certificate's fingerprint and a key to read it are kept in your iCloud so your Apple TVs can reach it.
+
+- Home automation. If you enter web addresses for an Apple TV, it calls them when Arty comes on screen and when it leaves. Each call says which of the two it is, the name you gave the Apple TV, a random identifier Arty made for it, and the time. Nothing else is sent, it goes only to the addresses you entered, and nothing is called unless you enter addresses.
+
+- The age check. To turn on works not reviewed by Arty, the companion app asks your device's age range feature whether you are an adult. Arty learns only the answer and keeps only whether the option is on.
+
+CRASH REPORTS
+
+Arty contains no crash reporting of its own. If you have chosen, in your device's settings, to share analytics with app developers, Apple may share anonymous crash reports with the developer, under Apple's terms.
+
+THIS WEBSITE
+
+This site uses no cookies, no analytics and no third-party scripts or fonts. The company that hosts it may keep standard server logs, such as network addresses, for security and operation.
+
+CHILDREN
+
+Arty is rated 13+ on the App Store. It collects no personal information from anyone, including children.
+
+CHANGES AND CONTACT
+
+If this policy changes, the new version will be posted at https://artytv.app/privacy/ with a new date. Questions: support@artytv.app.
+
+The same policy, in English and French: https://artytv.app/privacy/
