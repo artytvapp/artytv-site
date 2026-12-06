@@ -2,7 +2,7 @@
 
 # artytv.app: Arty's website
 
-**Version:** 1.7 — Last updated 2026-12-05
+**Version:** 1.8 — Last updated 2026-12-06
 
 The marketing site for Arty ("Arty – Art for Your TV"), to be published at `https://artytv.app` (decisions.md R3.65 in
 the artyv2 repo). It gives App Store Connect its support and privacy policy addresses and is the page to send people
@@ -96,3 +96,4 @@ with `sips`), as the Apple TV shows them; every one is CC0 from its museum:
 | 1.5 | 2026-12-03 | Live at https://artytv.app: DNS set at Namecheap, the certificate issued, Enforce HTTPS on. |
 | 1.6 | 2026-12-03 | artytv.app verified for the artytvapp account (TXT record at Namecheap). |
 | 1.7 | 2026-12-05 | The two App Review videos in `docs/videos/` (9.7 MB and 2.5 MB). |
+| 1.8 | 2026-12-06 | `appstore/apple-tv-privacy-policy-fr.txt`: the French privacy policy as plain text for App Store Connect's Apple TV Privacy Policy field (French), from `docs/fr/privacy/`. |

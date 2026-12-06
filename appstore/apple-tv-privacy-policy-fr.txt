@@ -1,0 +1,44 @@
+Politique de confidentialité d’Arty
+Dernière mise à jour : 4 décembre 2026
+
+En bref : Arty ne collecte aucune donnée. L’app n’a ni compte ni connexion, n’affiche aucune publicité, ne contient aucun code de mesure d’audience ou de pistage, et n’envoie rien à votre sujet à son développeur. Cette politique couvre les apps Arty pour Apple TV, iPhone, iPad et Mac, ainsi que le site artytv.app. Arty est conçu par un développeur indépendant, dont le nom figure comme vendeur sur sa page de l’App Store.
+
+CE QUI RESTE DANS VOTRE PROPRE ICLOUD
+
+Si vous utilisez iCloud, Arty conserve vos galeries, vos réglages, les œuvres et artistes que vous avez masqués, les noms donnés à vos Apple TV et la date de leur dernière activité dans votre propre espace iCloud privé, pour que vos appareils restent à jour. Cet espace appartient à votre compte Apple ; le développeur n’y a pas accès. La politique de confidentialité d’Apple s’applique à iCloud. Sur l’Apple TV, iCloud est facultatif.
+
+Si vous partagez votre Arty avec un autre compte Apple (un foyer), les galeries et réglages partagés le sont par iCloud avec ce seul compte. Pour le rejoindre, l’Apple TV de l’autre compte affiche un code ; quand vous le saisissez dans votre app, le lien vers votre Arty partagé est conservé dans la base iCloud publique d’Arty, sous un nom qu’on ne peut trouver qu’avec ce code. Votre app le supprime dès que l’Apple TV a rejoint le foyer, ou si vous annulez, et une Apple TV ne l’accepte plus après 15 minutes.
+
+CE QUE VOS APPAREILS TÉLÉCHARGENT
+
+- Le catalogue d’Arty (la liste des œuvres, des artistes et des galeries) est lu dans la base de données iCloud publique d’Arty. Il est le même pour tous et ne dit rien de vous.
+
+- Les images sont téléchargées par votre appareil directement auprès des musées et bibliothèques qui les détiennent : l’Art Institute of Chicago, le Metropolitan Museum of Art, le Cleveland Museum of Art, la National Gallery of Art, la Bibliothèque du Congrès et Wikimedia Commons. Comme pour toute requête web, leurs serveurs voient votre adresse réseau et ce qui est demandé. Leurs propres politiques de confidentialité s’appliquent. Arty ne leur envoie aucun identifiant vous concernant.
+
+- Les œuvres non vérifiées par Arty, si un adulte active cette option, sont trouvées en envoyant aux musées des recherches tirées des règles de la galerie (des noms d’artistes, par exemple), de la même manière directe.
+
+LES FONCTIONS QUE VOUS CONFIGUREZ VOUS-MÊME
+
+- Vos propres images. Un Mac où tourne Arty peut servir un dossier de vos images à vos Apple TV. Les images passent directement de votre Mac à vos Apple TV ; l’adresse du Mac, l’empreinte de son certificat et une clé de lecture sont conservées dans votre iCloud pour que vos Apple TV puissent le joindre.
+
+- La domotique. Si vous entrez des adresses web pour une Apple TV, elle les appelle quand Arty arrive à l’écran et quand il le quitte. Chaque appel indique lequel des deux il s’agit, le nom que vous avez donné à l’Apple TV, un identifiant aléatoire créé par Arty pour elle, et l’heure. Rien d’autre n’est envoyé, l’appel ne va qu’aux adresses que vous avez entrées, et rien n’est appelé tant que vous n’entrez pas d’adresses.
+
+- La vérification d’âge. Pour activer les œuvres non vérifiées par Arty, l’app compagnon demande à la fonction de tranche d’âge de votre appareil si vous êtes adulte. Arty n’apprend que la réponse et ne conserve que l’état de l’option.
+
+RAPPORTS DE PLANTAGE
+
+Arty ne contient aucun outil de rapport de plantage. Si vous avez choisi, dans les réglages de votre appareil, de partager les analyses avec les développeurs d’apps, Apple peut transmettre au développeur des rapports de plantage anonymes, selon les conditions d’Apple.
+
+LE SITE ARTYTV.APP
+
+Ce site n’utilise ni cookies, ni mesure d’audience, ni scripts ou polices de tiers. L’hébergeur peut conserver des journaux de serveur habituels, comme les adresses réseau, pour la sécurité et le fonctionnement.
+
+ENFANTS
+
+Arty est classé 13+ sur l’App Store. Il ne collecte aucune information personnelle, de personne, enfants compris.
+
+MODIFICATIONS ET CONTACT
+
+Si cette politique change, la nouvelle version sera publiée à l’adresse https://artytv.app/fr/privacy/ avec une nouvelle date. Questions : support@artytv.app.
+
+La même politique, en français et en anglais : https://artytv.app/fr/privacy/
