@@ -2,7 +2,7 @@
 
 # artytv.app: Arty's website
 
-**Version:** 1.6 — Last updated 2026-12-03
+**Version:** 1.7 — Last updated 2026-12-05
 
 The marketing site for Arty ("Arty – Art for Your TV"), to be published at `https://artytv.app` (decisions.md R3.65 in
 the artyv2 repo). It gives App Store Connect its support and privacy policy addresses and is the page to send people
@@ -24,6 +24,7 @@ The site is the `docs/` folder, which GitHub Pages serves from `main` (`docs/CNA
 | `/support/` | `docs/support/index.html`: contact and questions and answers |
 | `/privacy/` | `docs/privacy/index.html`: the privacy policy |
 | `/fr/`, `/fr/support/`, `/fr/privacy/` | the same in French, with the apps' own French names for screens and buttons |
+| `/videos/video1-private-collection.mp4`, `/videos/video2-household-sharing.mp4` | the two videos for App Review (a Mac serving a private collection; household sharing), linked from the review notes, not from the pages. The owner chose to show the Arty's name and the Mac's name in them. |
 
 App Store Connect: marketing URL `https://artytv.app/`, support URL `https://artytv.app/support/`, privacy policy URL
 `https://artytv.app/privacy/`.
@@ -94,3 +95,4 @@ with `sips`), as the Apple TV shows them; every one is CC0 from its museum:
 | 1.4 | 2026-12-03 | Hosting: GitHub Pages from `artytvapp/artytv-site`, `/docs`, artytv.app; the DNS records for Namecheap. |
 | 1.5 | 2026-12-03 | Live at https://artytv.app: DNS set at Namecheap, the certificate issued, Enforce HTTPS on. |
 | 1.6 | 2026-12-03 | artytv.app verified for the artytvapp account (TXT record at Namecheap). |
+| 1.7 | 2026-12-05 | The two App Review videos in `docs/videos/` (9.7 MB and 2.5 MB). |
